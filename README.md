@@ -22,7 +22,9 @@ Whisperion currently runs on **Windows 10 and 11 (x64) only**. Support for macOS
 
 Press **Ctrl+Space**, speak, then press it again to paste. You can change the shortcut or switch to push-to-talk. In automatic mode, tap to toggle recording or hold and release to finish.
 
-![Expanded widget during recording](assets/widget.png)
+![Compact and expanded widgets during recording, transcription, and text editing](assets/widgets.gif)
+
+*Recorded in version 2.4 · [See the widget in version 2.5](assets/widget.png)*
 
 The compact widget shows your mic activity. Expand it to see the timer and transcript. The **Voice reactive** glow follows your voice and changes color as Whisperion transcribes and edits your text.
 
@@ -99,6 +101,8 @@ Click a date to collapse or expand the day. The count stays visible. To scroll a
 ![Yesterday’s recordings with today collapsed](assets/history.png)
 
 Open **History** in the bottom right of the expanded widget. Pinning is optional. Click a row to copy the full text. History stays open by default, and copying leaves the queue intact.
+
+![Copying two transcripts in a row from the widget’s history while one message stays in the paste queue](assets/history.gif)
 
 ## Transcribe audio and video
 
